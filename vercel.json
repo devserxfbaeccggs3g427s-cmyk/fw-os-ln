@@ -2,19 +2,11 @@
   "rewrites": [
     {
       "source": "/(api/(?!ai/conversations(?:/|$)).*)",
-      "destination": "http://78.18.1.137:12300/blocked-or-custom" 
-    },
-    {
-      "source": "/(.*)",
-      "destination": "http://78.18.1.137:12300/$1"
-    },
-    {
-      "source": "/ops/(api/(?!ai/conversations(?:/|$)).*)",
       "destination": "http://78.18.1.137:12301/blocked-or-custom" 
     },
     {
-      "source": "/ops/:path*",
-      "destination": "http://78.18.1.137:12301/:path*"
+      "source": "/(.*)",
+      "destination": "http://78.18.1.137:12301/$1"
     }
   ]
 }
